@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", "Lora", Georgia, serif;
+  --font-display: "Playfair Display", "Lora", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Editorial brand styling - deep ink blacks, clean sands, crisp indigos */
+  --color-brand-50: #fcfbf8;
+  --color-brand-100: #f0eee9;
+  --color-brand-200: #e5e1da;
+  --color-brand-500: #4f46e5;
+  --color-brand-600: #1a1a1a;
+  --color-brand-700: #0f0f0f;
+  --color-brand-800: #312e81;
+  --color-brand-950: #121211;
+
+  /* Redefine slate to gorgeous warm editorial sand & charcoal */
+  --color-slate-5: #fdfdfb;
+  --color-slate-50: #f8f7f4;
+  --color-slate-100: #f0eee9;
+  --color-slate-200: #e5e1da;
+  --color-slate-300: #d1cac0;
+  --color-slate-400: #a39a8e;
+  --color-slate-500: #7a7266;
+  --color-slate-600: #4a463f;
+  --color-slate-700: #35322e;
+  --color-slate-800: #242220;
+  --color-slate-900: #1a1a1a;
+  --color-slate-950: #121211;
+
+  /* Also map gray, zinc, neutral to the same to avoid inconsistency across components */
+  --color-gray-50: #f8f7f4;
+  --color-gray-100: #f0eee9;
+  --color-gray-200: #e5e1da;
+  --color-gray-300: #d1cac0;
+  --color-gray-400: #a39a8e;
+  --color-gray-500: #7a7266;
+  --color-gray-600: #4a463f;
+  --color-gray-700: #35322e;
+  --color-gray-800: #242220;
+  --color-gray-900: #1a1a1a;
+  --color-gray-950: #121211;
+
+  --color-zinc-50: #f8f7f4;
+  --color-zinc-100: #f0eee9;
+  --color-zinc-200: #e5e1da;
+  --color-zinc-300: #d1cac0;
+  --color-zinc-400: #a39a8e;
+  --color-zinc-500: #7a7266;
+  --color-zinc-600: #4a463f;
+  --color-zinc-700: #35322e;
+  --color-zinc-800: #242220;
+  --color-zinc-900: #1a1a1a;
+  --color-zinc-950: #121211;
+
+  --color-neutral-50: #f8f7f4;
+  --color-neutral-100: #f0eee9;
+  --color-neutral-200: #e5e1da;
+  --color-neutral-300: #d1cac0;
+  --color-neutral-400: #a39a8e;
+  --color-neutral-500: #7a7266;
+  --color-neutral-600: #4a463f;
+  --color-neutral-700: #35322e;
+  --color-neutral-800: #242220;
+  --color-neutral-900: #1a1a1a;
+  --color-neutral-950: #121211;
+}
+
+/* Custom Editorial Aesthetic Overrides */
+body {
+  font-family: var(--font-sans);
+  background-color: #f8f7f4;
+  color: #1a1a1a;
+}
+
+.dark body {
+  background-color: #121211;
+  color: #eae8e3;
+}
+
+/* Glassmorphism Styles */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.dark .glass-panel {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
+}
+
+.dark .glass-card {
+  background: rgba(30, 41, 59, 0.5);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Animations */
+@keyframes pulse-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 8s ease-in-out infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 163, 175, 0.5);
+}

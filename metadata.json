@@ -1,0 +1,6 @@
+{
+  "name": "Freelancer Marketplace",
+  "description": "A premium, fully-functional marketplace for businesses to post projects and hire freelancers, and for freelancers to manage applications, chat, complete milestones, and receive payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
